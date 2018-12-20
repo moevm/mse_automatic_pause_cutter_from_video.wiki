@@ -1,0 +1,1 @@
+Welcome to the mse_automatic_pause_cutter_from_video wiki!
